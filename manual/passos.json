@@ -1,0 +1,927 @@
+[
+ {
+  "id": "cobrar",
+  "perfil": "financeiro",
+  "minutos": 2,
+  "menu": "Pedidos a receber",
+  "titulo": "Cobrar quem está devendo",
+  "objetivo": "Saber quem deve, há quanto tempo, e mandar a cobrança pelo WhatsApp.",
+  "precisa": "Perfil Financeiro. O cliente precisa ter telefone no cadastro.",
+  "resultado": "O WhatsApp abre com a mensagem pronta para o cliente. Você só confere e envia.",
+  "passos": [
+   {
+    "titulo": "Veja o aviso vermelho",
+    "texto": "Quando o prazo combinado de uma venda vence, este aviso aparece em todas as telas até o pagamento entrar.",
+    "img": "cobrar-1.webp",
+    "hl": {
+     "x": 19.58,
+     "y": 19.01,
+     "w": 79.17,
+     "h": 9.77
+    },
+    "clique": false
+   },
+   {
+    "titulo": "Leia os totais",
+    "texto": "Aqui está quanto falta receber, quantos pedidos passaram de 7 dias e quantos já têm comprovante esperando conferência.",
+    "img": "cobrar-2.webp",
+    "hl": {
+     "x": 19.58,
+     "y": 55.7,
+     "w": 79.17,
+     "h": 13.2
+    },
+    "clique": false
+   },
+   {
+    "titulo": "Filtre os atrasados",
+    "texto": "Toque em Há mais de 7 dias para deixar na lista só quem precisa de uma ligação.",
+    "img": "cobrar-3.webp",
+    "hl": {
+     "x": 55.45,
+     "y": 47.44,
+     "w": 11.77,
+     "h": 5.81
+    },
+    "clique": true
+   },
+   {
+    "titulo": "Cobre no WhatsApp",
+    "texto": "A mensagem já sai com o nome do cliente, o número do pedido e o valor. Nada é enviado sem você confirmar no WhatsApp.",
+    "img": "cobrar-4.webp",
+    "hl": {
+     "x": 43.57,
+     "y": 87.56,
+     "w": 15.09,
+     "h": 6.51
+    },
+    "clique": true
+   },
+   {
+    "titulo": "Baixe a lista completa",
+    "texto": "Relatório de cobrança gera a lista em PDF ou Excel, com o mesmo filtro que está na tela.",
+    "img": "cobrar-5.webp",
+    "hl": {
+     "x": 74.22,
+     "y": 11.8,
+     "w": 24.53,
+     "h": 6.51
+    },
+    "clique": true
+   }
+  ]
+ },
+ {
+  "id": "entrar",
+  "perfil": "vendedor",
+  "minutos": 1,
+  "menu": "Tela de entrada",
+  "semLogin": true,
+  "titulo": "Entrar e achar as telas",
+  "objetivo": "Conhecer o menu, a busca e o seu saldo antes de começar a vender.",
+  "precisa": "O e-mail e a senha que o administrador criou para você.",
+  "resultado": "A tela Nova venda abre, com seu nome no canto de baixo do menu.",
+  "passos": [
+   {
+    "titulo": "Digite e-mail e senha",
+    "texto": "Cada pessoa tem o próprio acesso. É ele que define quais telas aparecem e de quem é a comissão.",
+    "img": "entrar-1.webp",
+    "hl": {
+     "x": 36.74,
+     "y": 28.39,
+     "w": 26.53,
+     "h": 6.74
+    },
+    "clique": false
+   },
+   {
+    "titulo": "Ou use a demonstração",
+    "texto": "Nesta versão de exemplo, toque em um perfil para entrar sem digitar nada. Em uso real esses botões não existem.",
+    "img": "entrar-2.webp",
+    "hl": {
+     "x": 35,
+     "y": 71.61,
+     "w": 30,
+     "h": 19.53
+    },
+    "clique": true
+   },
+   {
+    "titulo": "Conheça o menu",
+    "texto": "O menu mostra só o que o seu perfil pode usar. Os números amarelos são pendências esperando você.",
+    "img": "entrar-3.webp",
+    "hl": {
+     "x": 0.42,
+     "y": 9.14,
+     "w": 17.5,
+     "h": 54.19
+    },
+    "clique": false
+   },
+   {
+    "titulo": "Busque qualquer coisa",
+    "texto": "Nome de cliente, produto ou número do pedido. No computador, Ctrl + K abre a busca de qualquer tela.",
+    "img": "entrar-4.webp",
+    "hl": {
+     "x": 48.67,
+     "y": 0.58,
+     "w": 14.72,
+     "h": 6.05
+    },
+    "clique": true
+   },
+   {
+    "titulo": "Acompanhe seu saldo",
+    "texto": "Este valor é a comissão já liberada para saque. Ele cresce quando o financeiro confirma o pagamento de uma venda sua.",
+    "img": "entrar-5.webp",
+    "hl": {
+     "x": 75.45,
+     "y": 0.58,
+     "w": 14.05,
+     "h": 6.05
+    },
+    "clique": false
+   }
+  ]
+ },
+ {
+  "id": "vender",
+  "perfil": "vendedor",
+  "minutos": 3,
+  "menu": "Nova venda",
+  "titulo": "Lançar uma venda",
+  "objetivo": "Registrar o pedido para o estoque separar e a sua comissão contar.",
+  "precisa": "Perfil Vendedor. Tenha em mãos o cliente, os produtos e como ele vai pagar.",
+  "resultado": "O pedido ganha um número, aparece em Minhas vendas e o estoque já vê o que separar.",
+  "passos": [
+   {
+    "titulo": "Abra Nova venda",
+    "texto": "É a primeira tela do vendedor. No celular, fica na barra de baixo.",
+    "img": "vender-1.webp",
+    "hl": {
+     "x": 0.42,
+     "y": 14.26,
+     "w": 17.5,
+     "h": 6.51
+    },
+    "clique": true
+   },
+   {
+    "titulo": "Escolha o cliente",
+    "texto": "Só aparecem os seus clientes. Se ele ainda não existe, toque em Novo, ao lado.",
+    "img": "vender-2.webp",
+    "hl": {
+     "x": 20.9,
+     "y": 25.41,
+     "w": 37.11,
+     "h": 6.74
+    },
+    "clique": false
+   },
+   {
+    "titulo": "Escolha o produto",
+    "texto": "O preço da tabela entra sozinho e o estoque é conferido na hora. Se faltar, a tela avisa antes de você vender.",
+    "img": "vender-3.webp",
+    "hl": {
+     "x": 21.81,
+     "y": 78.69,
+     "w": 29.39,
+     "h": 6.74
+    },
+    "clique": false
+   },
+   {
+    "titulo": "Informe a quantidade",
+    "texto": "Use + e − ou digite. Para incluir outro item, toque em Adicionar outro produto.",
+    "img": "vender-4.webp",
+    "hl": {
+     "x": 51.05,
+     "y": 78.46,
+     "w": 9.72,
+     "h": 6.98
+    },
+    "clique": false
+   },
+   {
+    "titulo": "Diga como ele paga",
+    "texto": "Registrar pagamento guarda o valor e o comprovante. A receber deixa em aberto, com ou sem prazo combinado.",
+    "img": "vender-5.webp",
+    "hl": {
+     "x": 20.9,
+     "y": 83.2,
+     "w": 44.53,
+     "h": 9.68
+    },
+    "clique": false
+   },
+   {
+    "titulo": "Confira e confirme",
+    "texto": "O total já considera descontos. Ao tocar em Confirmar venda, o estoque baixa e o pedido segue para o financeiro e para a separação.",
+    "img": "vender-6.webp",
+    "hl": {
+     "x": 82.75,
+     "y": 35.17,
+     "w": 14.68,
+     "h": 7.91
+    },
+    "clique": true
+   }
+  ]
+ },
+ {
+  "id": "orcamento",
+  "perfil": "vendedor",
+  "minutos": 2,
+  "menu": "Orçamentos",
+  "titulo": "Mandar um orçamento em PDF",
+  "objetivo": "Dar o preço por escrito e transformar em venda quando o cliente aprovar.",
+  "precisa": "Perfil Vendedor. O orçamento é montado na tela Nova venda, no botão Gerar orçamento.",
+  "resultado": "O PDF fica salvo no aparelho. O orçamento continua em Abertos até virar venda ou vencer.",
+  "passos": [
+   {
+    "titulo": "Abra Orçamentos",
+    "texto": "Aqui ficam todos os que você já fez, com a validade de cada um.",
+    "img": "orcamento-1.webp",
+    "hl": {
+     "x": 0.42,
+     "y": 24.96,
+     "w": 17.5,
+     "h": 6.51
+    },
+    "clique": true
+   },
+   {
+    "titulo": "Veja os que estão abertos",
+    "texto": "A etiqueta amarela diz quantos dias faltam para vencer. Vencido não vira venda: é preciso renovar.",
+    "img": "orcamento-2.webp",
+    "hl": {
+     "x": 19.58,
+     "y": 19.01,
+     "w": 7.29,
+     "h": 5.81
+    },
+    "clique": false
+   },
+   {
+    "titulo": "Abra o documento",
+    "texto": "Toque em Imprimir para ver o orçamento como o cliente vai receber.",
+    "img": "orcamento-3.webp",
+    "hl": {
+     "x": 33.03,
+     "y": 35.73,
+     "w": 7.77,
+     "h": 5.58
+    },
+    "clique": true
+   },
+   {
+    "titulo": "Salve o PDF",
+    "texto": "Salvar PDF guarda o arquivo para você mandar pelo WhatsApp ou por e-mail.",
+    "img": "orcamento-4.webp",
+    "hl": {
+     "x": 51.37,
+     "y": 86.05,
+     "w": 10.14,
+     "h": 6.51
+    },
+    "clique": true
+   },
+   {
+    "titulo": "Converta em venda",
+    "texto": "O cliente aprovou? Este botão leva tudo para Nova venda já preenchido. Só aí o estoque baixa.",
+    "img": "orcamento-5.webp",
+    "hl": {
+     "x": 61.23,
+     "y": 86.05,
+     "w": 14.74,
+     "h": 6.51
+    },
+    "clique": true
+   }
+  ]
+ },
+ {
+  "id": "saque",
+  "perfil": "vendedor",
+  "minutos": 1,
+  "menu": "Minha comissão",
+  "titulo": "Pedir o saque da comissão",
+  "objetivo": "Receber no Pix a comissão das vendas que já foram pagas.",
+  "precisa": "Perfil Vendedor com saldo disponível e a sua chave Pix.",
+  "resultado": "O pedido aparece em Saque pedido. Quando o financeiro paga, ele passa para Já recebido.",
+  "passos": [
+   {
+    "titulo": "Abra Minha comissão",
+    "texto": "O menu leva ao extrato de tudo que você ganhou.",
+    "img": "saque-1.webp",
+    "hl": {
+     "x": 0.42,
+     "y": 46.12,
+     "w": 17.5,
+     "h": 6.51
+    },
+    "clique": true
+   },
+   {
+    "titulo": "Entenda os valores",
+    "texto": "A liberar são vendas que o cliente ainda não pagou por inteiro. Só vira saldo depois que o financeiro confirma 100% do pagamento.",
+    "img": "saque-2.webp",
+    "hl": {
+     "x": 65.62,
+     "y": 19.01,
+     "w": 33.13,
+     "h": 13.2
+    },
+    "clique": false
+   },
+   {
+    "titulo": "Toque em Pedir saque",
+    "texto": "O botão mostra o valor que você pode retirar hoje.",
+    "img": "saque-3.webp",
+    "hl": {
+     "x": 20.97,
+     "y": 31.41,
+     "w": 12.41,
+     "h": 7.91
+    },
+    "clique": true
+   },
+   {
+    "titulo": "Confira valor e chave",
+    "texto": "O saldo inteiro já vem preenchido. Diminua se quiser deixar uma parte. Digite também a chave Pix que vai receber.",
+    "img": "saque-4.webp",
+    "hl": {
+     "x": 24.03,
+     "y": 42.81,
+     "w": 51.94,
+     "h": 6.74
+    },
+    "clique": false
+   },
+   {
+    "titulo": "Envie o pedido",
+    "texto": "O financeiro recebe na hora. O valor fica reservado e sai do saldo disponível até ser pago ou recusado.",
+    "img": "saque-5.webp",
+    "hl": {
+     "x": 65.42,
+     "y": 61.24,
+     "w": 10.56,
+     "h": 6.51
+    },
+    "clique": true
+   }
+  ]
+ },
+ {
+  "id": "conferir",
+  "perfil": "financeiro",
+  "minutos": 2,
+  "menu": "Conferir pagamentos",
+  "titulo": "Conferir um pagamento",
+  "objetivo": "Confirmar que o dinheiro entrou mesmo, antes de liberar a comissão.",
+  "precisa": "Perfil Financeiro e o extrato do banco aberto ao lado.",
+  "resultado": "O pagamento sai da fila, entra no extrato da conta e a comissão do vendedor é liberada.",
+  "passos": [
+   {
+    "titulo": "Abra Conferir pagamentos",
+    "texto": "O número amarelo é a fila: comprovantes que os vendedores enviaram e ninguém conferiu.",
+    "img": "conferir-1.webp",
+    "hl": {
+     "x": 0.42,
+     "y": 46.35,
+     "w": 17.5,
+     "h": 6.51
+    },
+    "clique": true
+   },
+   {
+    "titulo": "Abra o comprovante",
+    "texto": "Toque na miniatura para ver a imagem inteira, com zoom.",
+    "img": "conferir-2.webp",
+    "hl": {
+     "x": 21.25,
+     "y": 64.36,
+     "w": 6.67,
+     "h": 11.92
+    },
+    "clique": true
+   },
+   {
+    "titulo": "Compare com o banco",
+    "texto": "Veja valor, data e conta. Se algo não bate, use Recusar e diga o motivo: o vendedor vê a recusa no pedido e envia de novo.",
+    "img": "conferir-3.webp",
+    "hl": {
+     "x": 36.15,
+     "y": 13.27,
+     "w": 27.71,
+     "h": 61.4
+    },
+    "clique": false
+   },
+   {
+    "titulo": "Toque em Conferir",
+    "texto": "O botão abre a confirmação com os dados que o vendedor informou.",
+    "img": "conferir-4.webp",
+    "hl": {
+     "x": 60.81,
+     "y": 88.85,
+     "w": 8.99,
+     "h": 6.51
+    },
+    "clique": true
+   },
+   {
+    "titulo": "Ajuste o que entrou",
+    "texto": "Escreva o valor que caiu na conta. Se for menor que o informado, a diferença continua em aberto no pedido.",
+    "img": "conferir-5.webp",
+    "hl": {
+     "x": 24.03,
+     "y": 47.7,
+     "w": 25.97,
+     "h": 6.74
+    },
+    "clique": false
+   },
+   {
+    "titulo": "Confirme",
+    "texto": "Com 100% pago, a comissão é liberada sozinha. Tudo fica no registro de atividades, com seu nome e a hora.",
+    "img": "conferir-6.webp",
+    "hl": {
+     "x": 60.38,
+     "y": 66.48,
+     "w": 15.59,
+     "h": 6.51
+    },
+    "clique": true
+   }
+  ]
+ },
+ {
+  "id": "despesa",
+  "perfil": "financeiro",
+  "minutos": 2,
+  "menu": "Despesas",
+  "titulo": "Lançar uma conta a pagar",
+  "objetivo": "Não perder vencimento e ter o lucro do mês certo.",
+  "precisa": "Perfil Financeiro. Tenha o valor e a data de vencimento.",
+  "resultado": "A conta aparece em A pagar e avisa quando o vencimento estiver perto.",
+  "passos": [
+   {
+    "titulo": "Abra Despesas",
+    "texto": "Vencidas ficam em vermelho no topo. O número no menu conta quantas são.",
+    "img": "despesa-1.webp",
+    "hl": {
+     "x": 0.42,
+     "y": 78.44,
+     "w": 17.5,
+     "h": 6.51
+    },
+    "clique": true
+   },
+   {
+    "titulo": "Toque em Nova despesa",
+    "texto": "Serve para contas fixas, como aluguel, e para gastos do dia, como frete.",
+    "img": "despesa-2.webp",
+    "hl": {
+     "x": 87.07,
+     "y": 11.8,
+     "w": 11.68,
+     "h": 6.51
+    },
+    "clique": true
+   },
+   {
+    "titulo": "Escreva o que é",
+    "texto": "Use um nome que qualquer pessoa da equipe entenda. É ele que aparece no extrato e nos relatórios.",
+    "img": "despesa-3.webp",
+    "hl": {
+     "x": 31.67,
+     "y": 15.54,
+     "w": 36.67,
+     "h": 6.74
+    },
+    "clique": false
+   },
+   {
+    "titulo": "Informe o valor",
+    "texto": "Pode ser em real, dólar ou guarani. Em moeda estrangeira, a cotação usada fica guardada junto.",
+    "img": "despesa-4.webp",
+    "hl": {
+     "x": 31.67,
+     "y": 38.71,
+     "w": 18.33,
+     "h": 6.74
+    },
+    "clique": false
+   },
+   {
+    "titulo": "Defina a repetição",
+    "texto": "Escolha Todo mês e as próximas contas já ficam lançadas, com aviso perto do vencimento.",
+    "img": "despesa-5.webp",
+    "hl": {
+     "x": 31.67,
+     "y": 60.16,
+     "w": 18.33,
+     "h": 6.74
+    },
+    "clique": false
+   },
+   {
+    "titulo": "Salve",
+    "texto": "Se já pagou, marque a opção Esta já está paga e escolha a conta. Assim ela já sai do saldo.",
+    "img": "despesa-6.webp",
+    "hl": {
+     "x": 60.38,
+     "y": 85.63,
+     "w": 7.96,
+     "h": 6.51
+    },
+    "clique": true
+   }
+  ]
+ },
+ {
+  "id": "enviar",
+  "perfil": "estoque",
+  "minutos": 3,
+  "menu": "Pedidos para enviar",
+  "titulo": "Separar e enviar um pedido",
+  "objetivo": "Tirar o pedido da fila e avisar todo mundo que ele saiu.",
+  "precisa": "Perfil Estoque. Se for transportadora, o código de rastreio.",
+  "resultado": "O pedido vai para a aba Enviado, com o rastreio guardado, e o vendedor vê que ele já saiu.",
+  "passos": [
+   {
+    "titulo": "Abra Pedidos para enviar",
+    "texto": "A lista já vem com o que falta separar, do mais antigo para o mais novo.",
+    "img": "enviar-1.webp",
+    "hl": {
+     "x": 0.42,
+     "y": 24.96,
+     "w": 17.5,
+     "h": 6.51
+    },
+    "clique": true
+   },
+   {
+    "titulo": "Confira o que vai",
+    "texto": "Cada cartão traz os itens, a quantidade e o endereço. Pedido em vermelho está esperando mercadoria chegar.",
+    "img": "enviar-2.webp",
+    "hl": {
+     "x": 19.58,
+     "y": 31.37,
+     "w": 79.17,
+     "h": 37.27
+    },
+    "clique": false
+   },
+   {
+    "titulo": "Imprima a etiqueta",
+    "texto": "Sai com destinatário, endereço e número do pedido, pronta para colar na caixa.",
+    "img": "enviar-3.webp",
+    "hl": {
+     "x": 89.82,
+     "y": 59.92,
+     "w": 7.75,
+     "h": 5.58
+    },
+    "clique": true
+   },
+   {
+    "titulo": "Marque como separado",
+    "texto": "Toque em Pronto, separado quando a caixa estiver fechada. A hora e o seu nome ficam guardados.",
+    "img": "enviar-4.webp",
+    "hl": {
+     "x": 20.76,
+     "y": 58.76,
+     "w": 15.37,
+     "h": 7.91
+    },
+    "clique": true
+   },
+   {
+    "titulo": "Abra Pronto para envio",
+    "texto": "Aqui ficam as caixas fechadas que ainda não saíram.",
+    "img": "enviar-5.webp",
+    "hl": {
+     "x": 27.62,
+     "y": 48.41,
+     "w": 11.46,
+     "h": 5.81
+    },
+    "clique": true
+   },
+   {
+    "titulo": "Informe o rastreio",
+    "texto": "Escolha transportadora ou entrega própria e digite o código. Dá para mandar só uma parte: diminua a quantidade do item.",
+    "img": "enviar-6.webp",
+    "hl": {
+     "x": 24.03,
+     "y": 63.9,
+     "w": 25.97,
+     "h": 6.74
+    },
+    "clique": false
+   },
+   {
+    "titulo": "Registre o envio",
+    "texto": "Depois que chegar, marque Entregue na aba Enviado para fechar o pedido.",
+    "img": "enviar-7.webp",
+    "hl": {
+     "x": 63.72,
+     "y": 76.31,
+     "w": 12.26,
+     "h": 6.51
+    },
+    "clique": true
+   }
+  ]
+ },
+ {
+  "id": "entrada",
+  "perfil": "estoque",
+  "minutos": 1,
+  "menu": "Estoque",
+  "titulo": "Dar entrada de mercadoria",
+  "objetivo": "Deixar o saldo certo assim que a caixa chega.",
+  "precisa": "Perfil Estoque e a mercadoria contada. O preço de compra fica com o administrador.",
+  "resultado": "O saldo sobe na hora. Pedidos que esperavam esse produto são atendidos por ordem de chegada.",
+  "passos": [
+   {
+    "titulo": "Abra o estoque",
+    "texto": "Produto em falta aparece primeiro, com a quantidade que já foi vendida e ainda não existe.",
+    "img": "entrada-1.webp",
+    "hl": {
+     "x": 0.42,
+     "y": 35.65,
+     "w": 17.5,
+     "h": 6.51
+    },
+    "clique": true
+   },
+   {
+    "titulo": "Ache o produto",
+    "texto": "Busque por nome, marca, tipo ou código.",
+    "img": "entrada-2.webp",
+    "hl": {
+     "x": 19.58,
+     "y": 56.66,
+     "w": 28.61,
+     "h": 6.74
+    },
+    "clique": false
+   },
+   {
+    "titulo": "Toque em Entrada",
+    "texto": "Saída, ao lado, é para perda, vencimento ou uso interno. Venda não precisa: ela baixa sozinha.",
+    "img": "entrada-3.webp",
+    "hl": {
+     "x": 30.4,
+     "y": 46.71,
+     "w": 8.75,
+     "h": 6.51
+    },
+    "clique": true
+   },
+   {
+    "titulo": "Digite a quantidade",
+    "texto": "Conte as unidades, não as caixas. Use a observação para anotar o número da nota do fornecedor.",
+    "img": "entrada-4.webp",
+    "hl": {
+     "x": 24.03,
+     "y": 44.52,
+     "w": 25.97,
+     "h": 6.74
+    },
+    "clique": false
+   },
+   {
+    "titulo": "Confirme a entrada",
+    "texto": "O custo fica pendente para o administrador completar. Assim o lucro continua certo sem você ver os preços de compra.",
+    "img": "entrada-5.webp",
+    "hl": {
+     "x": 65.33,
+     "y": 59.52,
+     "w": 10.64,
+     "h": 6.51
+    },
+    "clique": true
+   }
+  ]
+ },
+ {
+  "id": "resultado",
+  "perfil": "admin",
+  "minutos": 2,
+  "menu": "Visão geral",
+  "titulo": "Ver como está o mês",
+  "objetivo": "Abrir o dia sabendo o lucro e o que está parado esperando você.",
+  "precisa": "Perfil Administrador. O sub-administrador vê a mesma tela, sem o custo de compra.",
+  "resultado": "Você sabe o lucro do período e qual pendência resolver primeiro.",
+  "passos": [
+   {
+    "titulo": "Abra a Visão geral",
+    "texto": "É a tela inicial do administrador. O logotipo, no topo do menu, sempre volta para ela.",
+    "img": "resultado-1.webp",
+    "hl": {
+     "x": 0.42,
+     "y": 9.38,
+     "w": 17.5,
+     "h": 6.51
+    },
+    "clique": true
+   },
+   {
+    "titulo": "Escolha o período",
+    "texto": "Hoje, 7 dias, mês ou as datas que quiser. Todos os valores desta faixa mudam juntos.",
+    "img": "resultado-2.webp",
+    "hl": {
+     "x": 59.41,
+     "y": 20.99,
+     "w": 38.16,
+     "h": 6.51
+    },
+    "clique": false
+   },
+   {
+    "titulo": "Leia a conta do lucro",
+    "texto": "O quadro verde mostra cada desconto: comissões, despesas, custo dos produtos e perdas. O que sobra é o lucro.",
+    "img": "resultado-3.webp",
+    "hl": {
+     "x": 22.01,
+     "y": 41.78,
+     "w": 29.75,
+     "h": 20.64
+    },
+    "clique": false
+   },
+   {
+    "titulo": "Resolva o que precisa de você",
+    "texto": "Cada cartão leva direto à tela da pendência. Vermelho é atraso; amarelo é espera.",
+    "img": "resultado-4.webp",
+    "hl": {
+     "x": 19.58,
+     "y": 36.96,
+     "w": 79.17,
+     "h": 43.2
+    },
+    "clique": false
+   },
+   {
+    "titulo": "Esconda os valores",
+    "texto": "Vai mostrar a tela para alguém? O olho no topo cobre todos os números. Toque de novo para voltar.",
+    "img": "resultado-5.webp",
+    "hl": {
+     "x": 71.51,
+     "y": 0.58,
+     "w": 3.61,
+     "h": 6.05
+    },
+    "clique": true
+   }
+  ]
+ },
+ {
+  "id": "aprovar",
+  "perfil": "admin",
+  "minutos": 2,
+  "menu": "Aprovações de vendas",
+  "titulo": "Aprovar um preço menor",
+  "objetivo": "Decidir se o vendedor pode vender abaixo da tabela.",
+  "precisa": "Perfil Administrador ou Financeiro. Quem pediu não pode aprovar o próprio pedido.",
+  "resultado": "O pedido volta a andar com o preço decidido e o vendedor vê a resposta.",
+  "passos": [
+   {
+    "titulo": "Abra Aprovações de vendas",
+    "texto": "O número amarelo mostra quantos pedidos estão parados esperando sua decisão.",
+    "img": "aprovar-1.webp",
+    "hl": {
+     "x": 0.42,
+     "y": 46.82,
+     "w": 17.5,
+     "h": 6.51
+    },
+    "clique": true
+   },
+   {
+    "titulo": "Veja o que mudou",
+    "texto": "Cada linha mostra o preço da tabela, a seta e o preço pedido, com o motivo escrito pelo vendedor.",
+    "img": "aprovar-2.webp",
+    "hl": {
+     "x": 20.76,
+     "y": 28.2,
+     "w": 76.81,
+     "h": 36.54
+    },
+    "clique": false
+   },
+   {
+    "titulo": "Abra o pedido se tiver dúvida",
+    "texto": "Gerenciar pedido traz pagamentos, envio, histórico e o lucro daquela venda.",
+    "img": "aprovar-3.webp",
+    "hl": {
+     "x": 20.76,
+     "y": 64.97,
+     "w": 9.81,
+     "h": 5.58
+    },
+    "clique": true
+   },
+   {
+    "titulo": "Confira o lucro",
+    "texto": "Veja se ainda vale a pena com o preço novo. Só o administrador enxerga este quadro.",
+    "img": "aprovar-4.webp",
+    "hl": {
+     "x": 24.93,
+     "y": 22.85,
+     "w": 50.14,
+     "h": 15.58
+    },
+    "clique": false
+   },
+   {
+    "titulo": "Aprove ou recuse",
+    "texto": "Aprovar aplica o preço e recalcula a comissão. Recusar mantém o preço da tabela. Enquanto você não decide, o pedido não é separado.",
+    "img": "aprovar-5.webp",
+    "hl": {
+     "x": 22.08,
+     "y": 56.02,
+     "w": 13.59,
+     "h": 6.51
+    },
+    "clique": true
+   }
+  ]
+ },
+ {
+  "id": "usuario",
+  "perfil": "admin",
+  "minutos": 2,
+  "menu": "Usuários",
+  "titulo": "Criar o acesso de alguém",
+  "objetivo": "Dar a cada pessoa o próprio login, só com as telas do trabalho dela.",
+  "precisa": "Perfil Administrador. Tenha nome, e-mail e, se for vendedor, o percentual de comissão.",
+  "resultado": "A pessoa aparece na lista e já consegue entrar com o e-mail e a senha que você definiu.",
+  "passos": [
+   {
+    "titulo": "Abra Usuários",
+    "texto": "A lista mostra o perfil e o último acesso de cada um. Bloquear corta o acesso na hora, sem apagar o histórico.",
+    "img": "usuario-1.webp",
+    "hl": {
+     "x": 0.42,
+     "y": 46.7,
+     "w": 17.5,
+     "h": 6.51
+    },
+    "clique": true
+   },
+   {
+    "titulo": "Toque em Novo usuário",
+    "texto": "Evite senha compartilhada. O registro de atividades só ajuda se cada pessoa entrar com o próprio login.",
+    "img": "usuario-2.webp",
+    "hl": {
+     "x": 87.45,
+     "y": 11.34,
+     "w": 11.3,
+     "h": 6.51
+    },
+    "clique": true
+   },
+   {
+    "titulo": "Escolha o perfil",
+    "texto": "É o perfil que decide as telas. Vendedor não vê custo nem as vendas dos colegas; Estoque não vê preço de compra.",
+    "img": "usuario-3.webp",
+    "hl": {
+     "x": 31.67,
+     "y": 11.51,
+     "w": 36.67,
+     "h": 31.63
+    },
+    "clique": false
+   },
+   {
+    "titulo": "Preencha nome e e-mail",
+    "texto": "O e-mail é o login. A pessoa pode trocar a senha depois, no canto de baixo do menu.",
+    "img": "usuario-4.webp",
+    "hl": {
+     "x": 31.67,
+     "y": 56.05,
+     "w": 36.67,
+     "h": 6.74
+    },
+    "clique": false
+   },
+   {
+    "titulo": "Salve",
+    "texto": "Para mudar o que cada perfil pode fazer, use a tela Permissões.",
+    "img": "usuario-5.webp",
+    "hl": {
+     "x": 60.38,
+     "y": 89.8,
+     "w": 7.96,
+     "h": 6.51
+    },
+    "clique": true
+   }
+  ]
+ }
+]

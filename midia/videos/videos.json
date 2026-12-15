@@ -1,0 +1,35 @@
+{
+ "tour": {
+  "segundos": 84,
+  "cenas": [
+   0
+  ]
+ },
+ "venda": {
+  "segundos": 100,
+  "cenas": [
+   0,
+   30.6,
+   55,
+   85.9
+  ]
+ },
+ "orcamento": {
+  "segundos": 23,
+  "cenas": [
+   0
+  ]
+ },
+ "tv": {
+  "segundos": 17,
+  "cenas": [
+   0
+  ]
+ },
+ "celular": {
+  "segundos": 30,
+  "cenas": [
+   0
+  ]
+ }
+}
